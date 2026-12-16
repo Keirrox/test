@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================
+       [EDIT] SEO & SOCIAL METADATA
+       ========================================================= -->
+  <title>Keirrox — SaaS Motion Design</title>
+  <meta
+    name="description"
+    content="Selected SaaS motion design, UI animation, and product films by Keirrox."
+  />
+  <meta name="author" content="Keirrox" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Keirrox — SaaS Motion Design" />
+  <meta
+    property="og:description"
+    content="Selected SaaS motion design, UI animation, and product films by Keirrox."
+  />
+  <meta property="og:image" content="./assets/thumbnails/project-01.jpg" />
+
+  <!-- Minimal inline SVG favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='18' font-weight='600'%3EK%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Typography: Inter (falls back cleanly to system sans-serif if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- =========================================================
+       NAVIGATION
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" aria-label="Keirrox Home">Keirrox</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO — SHORT & UNDERSTATED
+         Keeps the opening calm so your work appears immediately.
+         ========================================================= -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-content reveal">
+          <h1 class="hero-title">Motion design for digital products.</h1>
+          <p class="hero-subtitle">
+            SaaS interfaces, product launches, and software films by Keirrox.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SELECTED WORK
+         =========================================================
+         ASSET NAMING CONVENTION:
+         - Videos:     ./assets/videos/project-01.mp4 ... project-05.mp4
+         - Thumbnails: ./assets/thumbnails/project-01.jpg ... project-05.jpg
+
+         Each <article class="project-card"> uses:
+         - data-video-src    -> MP4 video path (used for preview & expanded player)
+         - data-video-poster -> 16:9 thumbnail path (fallback / poster frame)
+         - data-video-title  -> Title shown in the expanded player header
+         ========================================================= -->
+    <section id="work" class="work" aria-labelledby="work-heading">
+      <div class="container">
+        <h2 id="work-heading" class="visually-hidden">Selected Work</h2>
+
+        <div class="projects-grid">
+          <!-- ================= PROJECT 01 ================= -->
+          <article
+            class="project-card reveal"
+            data-video-src="./assets/videos/project-01.mp4"
+            data-video-poster="./assets/thumbnails/project-01.jpg"
+            data-video-title="Workflow Automation"
+          >
+            <div
+              class="project-media"
+              role="button"
+              tabindex="0"
+              aria-label="Open video player: Workflow Automation"
+            >
+              <!-- [EDIT] Replace video and poster paths if using custom filenames -->
+              <video
+                class="preview-video"
+                src="./assets/videos/project-01.mp4"
+                poster="./assets/thumbnails/project-01.jpg"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+
+              <!-- Shown only if the MP4 file has not been added yet -->
+              <div class="media-placeholder" aria-hidden="true">
+                <span class="placeholder-index">01</span>
+                <span class="placeholder-file">assets/videos/project-01.mp4</span>
+              </div>
+
+              <!-- Shown only if the browser blocks autoplay -->
+              <button
+                type="button"
+                class="preview-play-fallback"
+                aria-label="Play preview: Workflow Automation"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+                </svg>
+              </button>
+
+              <!-- Subtle preview mute/unmute toggle -->
+              <button
+                type="button"
+                class="preview-audio-btn"
+                aria-label="Unmute preview audio"
+                aria-pressed="false"
+                title="Unmute preview"
+              >
+                <svg class="icon-vol-off" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-vol-on" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-info">
+              <!-- [EDIT] Project Title & Optional Short Context -->
+              <h3 class="project-title">Workflow Automation</h3>
+              <p class="project-description">
+                Node-based automation flow and interface transitions.
+              </p>
+            </div>
+          </article>
+
+          <!-- ================= PROJECT 02 ================= -->
+          <article
+            class="project-card reveal"
+            data-video-src="./assets/videos/project-02.mp4"
+            data-video-poster="./assets/thumbnails/project-02.jpg"
+            data-video-title="Analytics Interface"
+          >
+            <div
+              class="project-media"
+              role="button"
+              tabindex="0"
+              aria-label="Open video player: Analytics Interface"
+            >
+              <!-- [EDIT] Replace video and poster paths if using custom filenames -->
+              <video
+                class="preview-video"
+                src="./assets/videos/project-02.mp4"
+                poster="./assets/thumbnails/project-02.jpg"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+
+              <div class="media-placeholder" aria-hidden="true">
+                <span class="placeholder-index">02</span>
+                <span class="placeholder-file">assets/videos/project-02.mp4</span>
+              </div>
+
+              <button
+                type="button"
+                class="preview-play-fallback"
+                aria-label="Play preview: Analytics Interface"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="preview-audio-btn"
+                aria-label="Unmute preview audio"
+                aria-pressed="false"
+                title="Unmute preview"
+              >
+                <svg class="icon-vol-off" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-vol-on" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-info">
+              <!-- [EDIT] Project Title & Optional Short Context -->
+              <h3 class="project-title">Analytics Interface</h3>
+              <p class="project-description">
+                Real-time chart motion and dashboard micro-interactions.
+              </p>
+            </div>
+          </article>
+
+          <!-- ================= PROJECT 03 ================= -->
+          <article
+            class="project-card reveal"
+            data-video-src="./assets/videos/project-03.mp4"
+            data-video-poster="./assets/thumbnails/project-03.jpg"
+            data-video-title="Design System Sync"
+          >
+            <div
+              class="project-media"
+              role="button"
+              tabindex="0"
+              aria-label="Open video player: Design System Sync"
+            >
+              <!-- [EDIT] Replace video and poster paths if using custom filenames -->
+              <video
+                class="preview-video"
+                src="./assets/videos/project-03.mp4"
+                poster="./assets/thumbnails/project-03.jpg"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+
+              <div class="media-placeholder" aria-hidden="true">
+                <span class="placeholder-index">03</span>
+                <span class="placeholder-file">assets/videos/project-03.mp4</span>
+              </div>
+
+              <button
+                type="button"
+                class="preview-play-fallback"
+                aria-label="Play preview: Design System Sync"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="preview-audio-btn"
+                aria-label="Unmute preview audio"
+                aria-pressed="false"
+                title="Unmute preview"
+              >
+                <svg class="icon-vol-off" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-vol-on" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-info">
+              <!-- [EDIT] Project Title & Optional Short Context -->
+              <h3 class="project-title">Design System Sync</h3>
+              <p class="project-description">
+                Token updates and component states across design and code.
+              </p>
+            </div>
+          </article>
+
+          <!-- ================= PROJECT 04 ================= -->
+          <article
+            class="project-card reveal"
+            data-video-src="./assets/videos/project-04.mp4"
+            data-video-poster="./assets/thumbnails/project-04.jpg"
+            data-video-title="Command Menu"
+          >
+            <div
+              class="project-media"
+              role="button"
+              tabindex="0"
+              aria-label="Open video player: Command Menu"
+            >
+              <!-- [EDIT] Replace video and poster paths if using custom filenames -->
+              <video
+                class="preview-video"
+                src="./assets/videos/project-04.mp4"
+                poster="./assets/thumbnails/project-04.jpg"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+
+              <div class="media-placeholder" aria-hidden="true">
+                <span class="placeholder-index">04</span>
+                <span class="placeholder-file">assets/videos/project-04.mp4</span>
+              </div>
+
+              <button
+                type="button"
+                class="preview-play-fallback"
+                aria-label="Play preview: Command Menu"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="preview-audio-btn"
+                aria-label="Unmute preview audio"
+                aria-pressed="false"
+                title="Unmute preview"
+              >
+                <svg class="icon-vol-off" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-vol-on" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-info">
+              <!-- [EDIT] Project Title & Optional Short Context -->
+              <h3 class="project-title">Command Menu</h3>
+              <p class="project-description">
+                Keyboard-first navigation and instant search choreography.
+              </p>
+            </div>
+          </article>
+
+          <!-- ================= PROJECT 05 ================= -->
+          <article
+            class="project-card reveal"
+            data-video-src="./assets/videos/project-05.mp4"
+            data-video-poster="./assets/thumbnails/project-05.jpg"
+            data-video-title="Billing &amp; Revenue"
+          >
+            <div
+              class="project-media"
+              role="button"
+              tabindex="0"
+              aria-label="Open video player: Billing and Revenue"
+            >
+              <!-- [EDIT] Replace video and poster paths if using custom filenames -->
+              <video
+                class="preview-video"
+                src="./assets/videos/project-05.mp4"
+                poster="./assets/thumbnails/project-05.jpg"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-hidden="true"
+              ></video>
+
+              <div class="media-placeholder" aria-hidden="true">
+                <span class="placeholder-index">05</span>
+                <span class="placeholder-file">assets/videos/project-05.mp4</span>
+              </div>
+
+              <button
+                type="button"
+                class="preview-play-fallback"
+                aria-label="Play preview: Billing and Revenue"
+                hidden
+              >
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 2.5L13 8L4 13.5V2.5Z" fill="currentColor" />
+                </svg>
+              </button>
+
+              <button
+                type="button"
+                class="preview-audio-btn"
+                aria-label="Unmute preview audio"
+                aria-pressed="false"
+                title="Unmute preview"
+              >
+                <svg class="icon-vol-off" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-vol-on" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                  <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="project-info">
+              <!-- [EDIT] Project Title & Optional Short Context -->
+              <h3 class="project-title">Billing &amp; Revenue</h3>
+              <p class="project-description">
+                Subscription states and automated invoicing walkthrough.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="editorial-split reveal">
+          <div class="editorial-label-col">
+            <h2 id="about-heading" class="section-label">About</h2>
+          </div>
+
+          <div class="editorial-content-col">
+            <p class="about-statement">
+              I'm a SaaS Motion Designer focused on transforming static
+              interfaces into engaging visual experiences. I enjoy combining
+              design, storytelling, and motion to communicate how digital
+              products work.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="editorial-split reveal">
+          <div class="editorial-label-col">
+            <h2 id="contact-heading" class="section-label">Contact</h2>
+          </div>
+
+          <div class="editorial-content-col">
+            <p class="contact-note">
+              For project inquiries or collaborations, get in touch directly.
+            </p>
+
+            <!-- [EDIT] Update email or Instagram URL if needed -->
+            <div class="contact-links">
+              <a href="mailto:keirrox0@gmail.com" class="contact-link">
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">keirrox0@gmail.com</span>
+                <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/keirrox/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link"
+              >
+                <span class="contact-link-label">Instagram</span>
+                <span class="contact-link-value">@keirrox</span>
+                <span class="contact-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       MINIMAL FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">Keirrox</span>
+        <span class="footer-copy">
+          &copy; <span id="current-year"></span>
+        </span>
+      </div>
+
+      <div class="footer-links">
+        <a
+          href="https://www.instagram.com/keirrox/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >
+          Instagram
+        </a>
+        <a href="mailto:keirrox0@gmail.com" class="footer-link">
+          Email
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       EXPANDED CUSTOM VIDEO PLAYER LIGHTBOX
+       Uses native <video> solely as the playback engine.
+       ========================================================= -->
+  <div
+    id="video-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal></div>
+
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title" class="modal-title"></h3>
+
+        <button
+          type="button"
+          class="modal-close"
+          data-close-modal
+          aria-label="Close video player"
+        >
+          Close
+        </button>
+      </div>
+
+      <div id="custom-player" class="kvp is-paused" tabindex="-1">
+        <video
+          id="kvp-video"
+          class="kvp-video"
+          playsinline
+          preload="metadata"
+        ></video>
+
+        <!-- Loading Spinner -->
+        <div class="kvp-loader" aria-hidden="true">
+          <span class="kvp-spinner"></span>
+        </div>
+
+        <!-- Center Play Button (shown when paused) -->
+        <button
+          type="button"
+          id="kvp-center-play"
+          class="kvp-center-play"
+          aria-label="Play video"
+        >
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 3.25L16.5 10L5 16.75V3.25Z" fill="currentColor" />
+          </svg>
+        </button>
+
+        <!-- Error State -->
+        <div id="kvp-error" class="kvp-error" hidden>
+          <p class="kvp-error-title">Video file not found</p>
+          <p class="kvp-error-text">
+            Add your MP4 file at the path below to enable playback:
+          </p>
+          <code id="kvp-error-path" class="kvp-error-path"></code>
+        </div>
+
+        <!-- Custom Controls Bar -->
+        <div id="kvp-controls" class="kvp-controls">
+          <div
+            id="kvp-timeline"
+            class="kvp-timeline"
+            role="slider"
+            tabindex="0"
+            aria-label="Seek video timeline"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div class="kvp-timeline-track">
+              <div id="kvp-buffered" class="kvp-timeline-buffered"></div>
+              <div id="kvp-progress" class="kvp-timeline-progress"></div>
+              <div id="kvp-thumb" class="kvp-timeline-thumb"></div>
+            </div>
+          </div>
+
+          <div class="kvp-controls-row">
+            <div class="kvp-controls-left">
+              <!-- Play / Pause -->
+              <button
+                type="button"
+                id="kvp-play-btn"
+                class="kvp-btn"
+                aria-label="Play"
+                title="Play / Pause (Space)"
+              >
+                <svg class="icon-play" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 2.25L13.5 8L3.5 13.75V2.25Z" fill="currentColor" />
+                </svg>
+                <svg class="icon-pause" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="3.5" y="2.5" width="3" height="11" fill="currentColor" />
+                  <rect x="9.5" y="2.5" width="3" height="11" fill="currentColor" />
+                </svg>
+              </button>
+
+              <!-- Volume / Mute -->
+              <div class="kvp-volume-group">
+                <button
+                  type="button"
+                  id="kvp-mute-btn"
+                  class="kvp-btn"
+                  aria-label="Mute"
+                  title="Mute / Unmute (M)"
+                >
+                  <svg class="icon-vol-on" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                    <path d="M11.25 5.25C12.2 6.05 12.75 7 12.75 8C12.75 9 12.2 9.95 11.25 10.75" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                  </svg>
+                  <svg class="icon-vol-off" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M2.5 6H5.5L9 3V13L5.5 10H2.5V6Z" fill="currentColor" />
+                    <path d="M11.25 6L14.25 10M14.25 6L11.25 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                  </svg>
+                </button>
+
+                <input
+                  type="range"
+                  id="kvp-volume"
+                  class="kvp-volume-slider"
+                  min="0"
+                  max="1"
+                  step="0.02"
+                  value="1"
+                  aria-label="Volume"
+                />
+              </div>
+
+              <!-- Time Display -->
+              <div class="kvp-time" aria-live="off">
+                <span id="kvp-current-time">0:00</span>
+                <span class="kvp-time-sep">/</span>
+                <span id="kvp-duration">0:00</span>
+              </div>
+            </div>
+
+            <div class="kvp-controls-right">
+              <!-- Playback Speed -->
+              <div class="kvp-speed-wrapper">
+                <button
+                  type="button"
+                  id="kvp-speed-btn"
+                  class="kvp-btn kvp-btn-text"
+                  aria-haspopup="menu"
+                  aria-expanded="false"
+                  aria-label="Playback speed"
+                  title="Playback speed"
+                >
+                  1x
+                </button>
+
+                <div
+                  id="kvp-speed-menu"
+                  class="kvp-speed-menu"
+                  role="menu"
+                  aria-label="Playback speed options"
+                  hidden
+                >
+                  <button type="button" class="kvp-speed-option" role="menuitemradio" aria-checked="false" data-speed="0.5">0.5x</button>
+                  <button type="button" class="kvp-speed-option" role="menuitemradio" aria-checked="false" data-speed="0.75">0.75x</button>
+                  <button type="button" class="kvp-speed-option is-active" role="menuitemradio" aria-checked="true" data-speed="1">1x</button>
+                  <button type="button" class="kvp-speed-option" role="menuitemradio" aria-checked="false" data-speed="1.25">1.25x</button>
+                  <button type="button" class="kvp-speed-option" role="menuitemradio" aria-checked="false" data-speed="1.5">1.5x</button>
+                  <button type="button" class="kvp-speed-option" role="menuitemradio" aria-checked="false" data-speed="2">2x</button>
+                </div>
+              </div>
+
+              <!-- Fullscreen -->
+              <button
+                type="button"
+                id="kvp-fullscreen-btn"
+                class="kvp-btn"
+                aria-label="Enter fullscreen"
+                title="Fullscreen (F)"
+              >
+                <svg class="icon-fs-enter" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 6V2.5H6M10 2.5H13.5V6M13.5 10V13.5H10M6 13.5H2.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+                <svg class="icon-fs-exit" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 2.5V6H2.5M13.5 6H10V2.5M10 13.5V10H13.5M2.5 10H6V13.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
